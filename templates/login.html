@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="bg-white shadow p-6 rounded max-w-md mx-auto">
+  <h1 class="text-2xl font-bold mb-4">Login</h1>
+  <form method="post" class="space-y-4">
+    {% csrf_token %}
+    {{ form.non_field_errors }}
+    <div>
+      <label class="block text-sm font-medium mb-1">Username</label>
+      {{ form.username }}
+    </div>
+    <div>
+      <label class="block text-sm font-medium mb-1">Password</label>
+      {{ form.password }}
+    </div>
+    <button type="submit" class="bg-black text-white px-4 py-2 rounded">Login</button>
+  </form>
+  <p class="text-sm text-gray-600 mt-4">Don't have an account? <a class="text-black underline" href="/signup">Sign up</a></p>
+</div>
+{% endblock %}

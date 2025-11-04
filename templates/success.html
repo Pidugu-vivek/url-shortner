@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="bg-white shadow p-6 rounded">
+  <h1 class="text-2xl font-bold mb-4">Your short link is ready!</h1>
+  <div class="flex items-center space-x-3">
+    <input value="{{ short_link }}" readonly class="flex-1 border rounded px-3 py-2" />
+    <a href="{{ short_link }}" class="bg-black text-white px-4 py-2 rounded" target="_blank">Open</a>
+  </div>
+  <a href="/" class="text-sm text-gray-700 hover:text-black mt-4 inline-block">Create another</a>
+</div>
+{% endblock %}

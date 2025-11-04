@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="bg-white shadow p-6 rounded">
+  <h1 class="text-2xl font-bold mb-4">My URLs</h1>
+  {% if urls %}
+    <ul class="divide-y">
+      {% for u in urls %}
+        <li class="py-3 flex flex-col sm:flex-row sm:items-center sm:justify-between">
+          <div class="truncate">
+            <p class="text-sm text-gray-500 truncate">{{ u.long_url }}</p>
+            <a class="text-black" href="/{{ u.short_code }}/" target="_blank">/{{ u.short_code }}/</a>
+          </div>
+          <div class="mt-2 sm:mt-0">
+            <a class="text-sm text-gray-700 underline" href="/{{ u.short_code }}/" target="_blank">Open</a>
+          </div>
+        </li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p class="text-gray-600">You haven't created any URLs yet.</p>
+  {% endif %}
+</div>
+{% endblock %}

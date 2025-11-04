@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="bg-white shadow p-6 rounded">
+  <h1 class="text-2xl font-bold mb-4">Shorten a URL</h1>
+  <form method="post" class="space-y-4">
+    {% csrf_token %}
+    <div>
+      <label class="block text-sm font-medium mb-1">Long URL</label>
+      <input name="long_url" type="url" required placeholder="https://example.com/very/long/url" class="w-full border rounded px-3 py-2" />
+    </div>
+    <button type="submit" class="bg-black text-white px-4 py-2 rounded">Shorten</button>
+  </form>
+  <p class="text-sm text-gray-500 mt-3">Only logged-in users can create short links.</p>
+</div>
+{% endblock %}

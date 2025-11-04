@@ -1,0 +1,46 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Django stuff
+*.log
+staticfiles/
+media/
+
+# Local sqlite database
+db.sqlite3
+
+# Virtual environments
+venv/
+.env
+.env.*
+
+# Pytest / coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# MyPy / Pyright / cache
+.mypy_cache/
+.pyrightcache/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Node (if ever used for tooling)
+node_modules/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/

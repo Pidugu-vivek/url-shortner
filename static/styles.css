@@ -1,0 +1,19 @@
+/* Minimal custom CSS to complement Tailwind */
+:root {
+  --brand: #111827;
+}
+
+input, select, textarea {
+  border: 1px solid #e5e7eb;
+  border-radius: 0.375rem;
+  padding: 0.5rem 0.75rem;
+}
+
+button:disabled {
+  opacity: 0.6;
+}
+
+/* Navbar shadow tweak */
+nav {
+  box-shadow: 0 1px 0 rgba(0,0,0,0.04);
+}
